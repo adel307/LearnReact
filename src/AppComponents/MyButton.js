@@ -1,12 +1,8 @@
-import './Button.css';
 import { useState } from "react";
+import "./MyButton.css";
 
 function Button (){
-    console.log("rendar")
-    // console.log(useState(name))
     let [name,SetName] = useState("adel");
-    
-    // console.log(SetNameValue)
 
     function ButtonFunc (){
         if (name === "adel"){
@@ -17,10 +13,12 @@ function Button (){
         }
         
     }
-    return (<>
-        <button onClick = {ButtonFunc}> click here </button>
-        <p>{name}</p>
-    </>)
+    return (
+        <div className="MyButton">
+            <button onClick = {ButtonFunc}> click here </button>
+            <p>{name}</p>
+        </div>
+    )
 }
 
 export default Button ;

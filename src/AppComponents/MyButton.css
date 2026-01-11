@@ -1,0 +1,14 @@
+.MyButton {
+  margin: 10px;
+  padding: 10px;
+  background-color: rgb(0, 12, 62);
+  display:grid;
+  width: 50vh;
+  box-shadow: 10px 10px 10px black;
+}
+
+.MyButton >button {
+  height: 50px;
+  background-color: aqua;
+
+}
