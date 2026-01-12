@@ -6,10 +6,11 @@
 }
 
 .Form{
-    margin: 10px;
-    padding: 10px;
-    background-color: rgb(9, 9, 27);
-    display:flex;
+  margin: 10px;
+  padding: 10px;
+  background-color: rgb(9, 9, 27);
+  display:flex;
+  justify-content: space-between;
 }
 
 .InputGroup{
@@ -39,3 +40,7 @@
   margin-bottom: 20px;
 }
 
+.SubmitBtn {
+  height: 30px;
+  bottom: 300px;
+}

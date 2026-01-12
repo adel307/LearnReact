@@ -1,6 +1,5 @@
 import { useState } from "react";
 import Button from './AppComponents/MyButton';
-import MyInput from './AppComponents/MyInput';
 import MyForm from "./AppComponents/MyForm";
 import logo from './logo.svg';
 import './App.css';
@@ -40,7 +39,6 @@ function App() {
         <img src={logo} className="App-logo" alt="logo" />
         <p>Edit src/App.js and save to reload.</p>
         <div className="StatsDiv">
-          <MyInput/>
           <div className="FormAndButtonsDiv">
             <MyForm/>
             <div className={"ButtonsDiv"}>
