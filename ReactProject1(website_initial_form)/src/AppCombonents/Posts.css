@@ -1,0 +1,46 @@
+.PostsContainerTitleStyle {
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(0, 255, 140);
+    border: 5px solid rgb(0, 255, 140);
+    color: rgb(16, 6, 148);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom: 2px solid rgb(16, 6, 148); /* زيادة السمك قليلاً للوضوح */
+    
+    /* تعديل: جعل النص في المنتصف */
+    text-align: center; 
+    padding: 10px 0;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.PostsContainerStyle {
+    background-color: rgb(0, 255, 140);
+    border: 5px solid rgb(0, 255, 140);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    
+    display: grid;
+    /* تعديل: جعل الأعمدة مرنة بحيث لا تقل عن 250px وتتوزع تلقائياً */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    justify-items: center;
+    gap: 20px; /* زيادة الفراغ بين البطاقات */
+    padding: 20px;
+}
+
+.PostStyle {
+    border: 5px solid rgb(5, 124, 5);
+    background-color: rgb(0, 255, 0);
+    height: 100%; /* لضمان تساوي ارتفاع البطاقات في الصف الواحد */
+    width: 90%;  /* جعل العرض يعتمد على مساحة العمود في الـ Grid */
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 12px; /* زوايا أنعم قليلاً */
+    box-sizing: border-box; /* لضمان عدم خروج الـ padding عن العرض المحدد */
+    transition: transform 0.2s; /* إضافة تأثير تفاعلي بسيط */
+}
+
+.PostStyle:hover {
+    transform: translateY(-5px); /* حركة خفيفة عند تمرير الماوس */
+}

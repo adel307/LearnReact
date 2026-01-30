@@ -1,0 +1,38 @@
+/* الحاوية الأساسية للشريط الجانبي */
+.SideBarStyle {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 260px;
+    height: 100vh; /* يمتد على كامل ارتفاع الشاشة */
+    background-color: red;
+    display: flex;
+    flex-direction: column; /* ترتيب العناصر (العنوان ثم الأزرار) عمودياً */
+    box-shadow: 4px 0 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* العنوان (يكون في قمة الـ Sidebar تلقائياً) */
+.SideBarHeaderStyle {
+    width: 100%;
+    margin: 0;
+    padding: 25px 0;
+    background-color: red;
+    color: rgb(16, 6, 148);
+    font-family: sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 2px solid rgb(16, 6, 148);
+    box-sizing: border-box;
+}
+
+/* حاوية الأزرار (تأتي بعد العنوان مباشرة) */
+.ButtonsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
